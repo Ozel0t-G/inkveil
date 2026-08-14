@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  background: Canvas;
+  color: CanvasText;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  line-height: 1.6;
+}
+
+main {
+  width: min(760px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 64px 0 80px;
+}
+
+header {
+  margin-bottom: 40px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2.3rem, 7vw, 4rem);
+  letter-spacing: -0.045em;
+}
+
+h2 {
+  margin-top: 42px;
+  letter-spacing: -0.02em;
+}
+
+a { color: #087fe7; }
+
+.lede {
+  color: color-mix(in srgb, CanvasText 65%, transparent);
+  font-size: 1.15rem;
+}
+
+.card {
+  padding: 22px;
+  margin: 18px 0;
+  border: 1px solid color-mix(in srgb, CanvasText 14%, transparent);
+  border-radius: 22px;
+  background: color-mix(in srgb, Canvas 92%, CanvasText 8%);
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid color-mix(in srgb, CanvasText 14%, transparent);
+  color: color-mix(in srgb, CanvasText 60%, transparent);
+  font-size: .92rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  a { color: #55aaff; }
+}
